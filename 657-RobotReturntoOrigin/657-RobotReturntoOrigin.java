@@ -1,4 +1,4 @@
-// Last updated: 12/31/2026, 10:15:48 AM
+// Last updated: 12/31/2026, 10:21:30 AM
 1class Solution {
 2    public boolean judgeCircle(String moves) {
 3        int x=0;
@@ -10,10 +10,7 @@
 9            if(ch=='U') y++;
 10            else if(ch=='D') y--;
 11        }
-12        if(x==0 && y==0){
-13            return true;
-14        }
-15        return false;
-16        
-17    }
-18}
+12        return (x==0 && y==0);
+13        
+14    }
+15}
