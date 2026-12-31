@@ -1,16 +1,21 @@
-// Last updated: 12/31/2026, 10:21:30 AM
-1class Solution {
-2    public boolean judgeCircle(String moves) {
-3        int x=0;
-4        int y=0;
-5        for(int i=0;i<moves.length();i++){
-6            char ch = moves.charAt(i);
-7            if(ch=='R') x++;
-8            else if(ch=='L')x--;
-9            if(ch=='U') y++;
-10            else if(ch=='D') y--;
-11        }
-12        return (x==0 && y==0);
-13        
-14    }
-15}
+// Last updated: 12/31/2026, 10:24:41 AM
+class Solution {
+    public boolean judgeCircle(String moves) {
+        int x = 0, y = 0;  
+
+        for (char c : moves.toCharArray()) {
+            switch (c) {
+                case 'U': y += 1; break;
+                case 'D': y -= 1; break;
+                case 'L': x -= 1; break;
+                case 'R': x += 1; break;
+            }
+        }
+
+        if (x == 0 && y == 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+}
